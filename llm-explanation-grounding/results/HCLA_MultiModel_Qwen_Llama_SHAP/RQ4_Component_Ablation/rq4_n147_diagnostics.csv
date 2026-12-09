@@ -1,0 +1,7 @@
+﻿metric,possible_case_rep_pairs,complete_case_rep_pairs,dropped_pairs,dropped_keys
+ESR,150,150,0,
+UCR,150,150,0,
+CR,150,150,0,
+clarity,150,150,0,
+trust_support,150,150,0,
+actionability,150,150,0,

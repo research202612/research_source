@@ -1,0 +1,2 @@
+﻿qwen_calls,llama_calls,qwen_input_tokens,qwen_output_tokens,llama_input_tokens,llama_output_tokens,qwen_total_tokens,llama_total_tokens
+1500,1500,736922,198315,839310,11955,935237,851265

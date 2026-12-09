@@ -1,0 +1,2 @@
+﻿qwen_calls_expected,llama_calls_expected,total_api_calls_expected,total_input_tokens,total_output_tokens,total_tokens,total_cost_usd,main_qwen_sec,main_llama_sec,stability_qwen_sec,stability_llama_sec,total_elapsed_sec,total_elapsed_min,total_elapsed_hour
+300,300,600,0,0,0,,0.011764049530029297,160.12735056877136,181.55565738677979,432.1077060699463,774.2805054187775,12.904675090312958,0.21507791817188263

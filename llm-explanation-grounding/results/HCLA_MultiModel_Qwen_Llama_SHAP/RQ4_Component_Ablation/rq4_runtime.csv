@@ -1,0 +1,2 @@
+﻿n_cases,reps,conditions,expected_rows,completed_rows,missing_rows,runtime_sec,runtime_min,runtime_hour,mean_generation_sec,mean_grounded_judge_sec,mean_quality_judge_sec,mean_total_sec_per_row,estimated_qwen_calls,estimated_llama_calls,estimated_total_api_calls
+50,3,4,600,600,0,3456.0553064346313,57.60092177391052,0.9600153628985088,5.32812579035759,5.781881430546442,0.8367692760626475,11.946778655052185,750,1200,1950

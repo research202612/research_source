@@ -1,0 +1,2 @@
+﻿judge2_model,temperature,runtime_A_min,runtime_B_min,explanations
+mistralai/mistral-large-2512,0.0,3.9846581776936847,2.7193215131759643,100

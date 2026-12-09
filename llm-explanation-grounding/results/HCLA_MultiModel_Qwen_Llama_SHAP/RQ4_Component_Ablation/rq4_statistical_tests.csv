@@ -1,0 +1,43 @@
+﻿metric,test,comparison,statistic,p_raw,p_holm,n
+ESR,Friedman,All Conditions,36.295597484277096,6.4846166488902e-08,,147
+ESR,Wilcoxon,Full_HCLA vs Without_RoleSeparation,3559.0,0.016974589727004573,0.05092376918101372,147
+ESR,Wilcoxon,Full_HCLA vs Without_EvidenceConstraint,2359.0,7.031681508176964e-09,4.2190089049061784e-08,147
+ESR,Wilcoxon,Full_HCLA vs Without_InteractiveRefinement,4023.0,0.07667378291037683,0.15334756582075365,147
+ESR,Wilcoxon,Without_RoleSeparation vs Without_EvidenceConstraint,2832.0,1.2174371267340724e-05,6.087185633670362e-05,147
+ESR,Wilcoxon,Without_RoleSeparation vs Without_InteractiveRefinement,4633.5,0.5305607452589445,0.5305607452589445,147
+ESR,Wilcoxon,Without_EvidenceConstraint vs Without_InteractiveRefinement,3112.0,2.622038158192594e-05,0.00010488152632770377,147
+UCR,Friedman,All Conditions,34.380586592178965,1.646528048459503e-07,,147
+UCR,Wilcoxon,Full_HCLA vs Without_RoleSeparation,3683.0,0.034183907751970576,0.10255172325591172,147
+UCR,Wilcoxon,Full_HCLA vs Without_EvidenceConstraint,2396.0,1.0833663931877347e-08,6.500198359126408e-08,147
+UCR,Wilcoxon,Full_HCLA vs Without_InteractiveRefinement,4037.5,0.08188962738579389,0.16377925477158778,147
+UCR,Wilcoxon,Without_RoleSeparation vs Without_EvidenceConstraint,2731.0,4.549978836367528e-06,2.274989418183764e-05,147
+UCR,Wilcoxon,Without_RoleSeparation vs Without_InteractiveRefinement,4612.0,0.41802370790568644,0.41802370790568644,147
+UCR,Wilcoxon,Without_EvidenceConstraint vs Without_InteractiveRefinement,3152.0,3.719277632776467e-05,0.0001487711053110587,147
+CR,Friedman,All Conditions,8.000000000005603,0.04601170568911558,,147
+CR,Wilcoxon,Full_HCLA vs Without_RoleSeparation,8.0,0.16142946236708333,0.7038638668567507,147
+CR,Wilcoxon,Full_HCLA vs Without_EvidenceConstraint,4.0,0.7127018566581784,1.0,147
+CR,Wilcoxon,Full_HCLA vs Without_InteractiveRefinement,1.0,0.6547208460185769,1.0,147
+CR,Wilcoxon,Without_RoleSeparation vs Without_EvidenceConstraint,15.5,0.21976847950216116,0.7038638668567507,147
+CR,Wilcoxon,Without_RoleSeparation vs Without_InteractiveRefinement,1.5,0.020706216472488822,0.12423729883493292,147
+CR,Wilcoxon,Without_EvidenceConstraint vs Without_InteractiveRefinement,1.0,0.14077277337135014,0.7038638668567507,147
+clarity,Friedman,All Conditions,74.11656441717835,5.603193428418776e-16,,147
+clarity,Wilcoxon,Full_HCLA vs Without_RoleSeparation,294.0,0.04233022912136072,0.08466045824272143,147
+clarity,Wilcoxon,Full_HCLA vs Without_EvidenceConstraint,75.0,8.105017320908301e-10,4.86301039254498e-09,147
+clarity,Wilcoxon,Full_HCLA vs Without_InteractiveRefinement,140.0,1.2967524285378007e-09,6.483762142689004e-09,147
+clarity,Wilcoxon,Without_RoleSeparation vs Without_EvidenceConstraint,78.0,1.1351001060823163e-06,4.540400424329265e-06,147
+clarity,Wilcoxon,Without_RoleSeparation vs Without_InteractiveRefinement,129.0,2.3800765057439e-06,7.1402295172317e-06,147
+clarity,Wilcoxon,Without_EvidenceConstraint vs Without_InteractiveRefinement,85.5,0.6698153575994166,0.6698153575994166,147
+trust_support,Friedman,All Conditions,60.06489184692198,5.693545725253625e-13,,147
+trust_support,Wilcoxon,Full_HCLA vs Without_RoleSeparation,342.0,0.8694170607412391,0.8694170607412391,147
+trust_support,Wilcoxon,Full_HCLA vs Without_EvidenceConstraint,413.0,8.175614866729254e-05,0.00032702459466917017,147
+trust_support,Wilcoxon,Full_HCLA vs Without_InteractiveRefinement,199.5,1.343992935371727e-08,6.719964676858635e-08,147
+trust_support,Wilcoxon,Without_RoleSeparation vs Without_EvidenceConstraint,450.0,0.00015970085178379595,0.00047910255535138784,147
+trust_support,Wilcoxon,Without_RoleSeparation vs Without_InteractiveRefinement,165.0,7.582635973821941e-09,4.5495815842931643e-08,147
+trust_support,Wilcoxon,Without_EvidenceConstraint vs Without_InteractiveRefinement,192.5,0.023140931308743732,0.046281862617487464,147
+actionability,Friedman,All Conditions,76.00173010380624,2.2099952623108795e-16,,147
+actionability,Wilcoxon,Full_HCLA vs Without_RoleSeparation,247.5,0.0005320055051392492,0.0015960165154177476,147
+actionability,Wilcoxon,Full_HCLA vs Without_EvidenceConstraint,88.5,5.571713307870348e-12,3.343027984722209e-11,147
+actionability,Wilcoxon,Full_HCLA vs Without_InteractiveRefinement,210.0,3.19128121407289e-09,1.595640607036445e-08,147
+actionability,Wilcoxon,Without_RoleSeparation vs Without_EvidenceConstraint,211.5,1.3395250422195185e-05,5.358100168878074e-05,147
+actionability,Wilcoxon,Without_RoleSeparation vs Without_InteractiveRefinement,282.0,0.0006885138966450773,0.0015960165154177476,147
+actionability,Wilcoxon,Without_EvidenceConstraint vs Without_InteractiveRefinement,186.0,0.17006696145390476,0.17006696145390476,147

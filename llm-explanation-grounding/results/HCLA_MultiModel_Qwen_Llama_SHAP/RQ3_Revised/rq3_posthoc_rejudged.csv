@@ -1,0 +1,13 @@
+﻿metric,comparison,statistic,p_raw,p_holm,n
+clarity,Friedman (4 methods),142.08333333333331,1.343484920883623e-30,,50
+clarity,HCLA vs Numerical,0.0,8.974753312527484e-11,8.974753312527484e-11,50
+clarity,HCLA vs Feature Attribution,0.0,7.098670445201004e-12,2.1296011335603012e-11,50
+clarity,HCLA vs Template,0.0,1.9703444711799168e-11,3.9406889423598336e-11,50
+evidence_integration,Friedman (4 methods),144.72000000000006,3.6276556466324115e-31,,50
+evidence_integration,HCLA vs Numerical,0.0,1.1710520055541122e-11,3.513156016662337e-11,50
+evidence_integration,HCLA vs Feature Attribution,0.0,1.1710520055541122e-11,3.513156016662337e-11,50
+evidence_integration,HCLA vs Template,0.0,2.3698796787759044e-10,2.3698796787759044e-10,50
+calibrated_usefulness,Friedman (4 methods),135.4928571428571,3.5413488192667515e-29,,50
+calibrated_usefulness,HCLA vs Numerical,0.0,1.5738983364691452e-10,4.721695009407436e-10,50
+calibrated_usefulness,HCLA vs Feature Attribution,0.0,4.2380554260794433e-10,8.476110852158887e-10,50
+calibrated_usefulness,HCLA vs Template,18.0,2.432743735024376e-08,2.432743735024376e-08,50

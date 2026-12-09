@@ -1,0 +1,2 @@
+﻿n_cases,reps,conditions,expected_rows,actual_rows,qwen_workers,llama_workers,qwen_sec,llama_sec,total_sec,total_min,total_hour,judge_parse_errors
+50,10,3,1500,1500,5,5,1154.6751577854156,227.67414045333862,1383.0679640769958,23.051132734616598,0.3841855455769433,0
